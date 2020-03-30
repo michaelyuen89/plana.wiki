@@ -7,17 +7,32 @@
 
 **3. Projects**
 * Users can create, read, update, and destroy projects
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 
 **4. Tasks**
 * Users can create, read, update, and destroy tasks
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 
 **5. Teams**
 * Users can create teams
 * Users can add team members
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 
 **6. Users**
 * Logged in user can access and edit their profile
 * Users have a dashboard that shows their tasks for teams and projects
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
+
 
 
 **7. Production README**
