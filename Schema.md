@@ -15,6 +15,7 @@
 |-----------|-----------|-----------|
 |id|integer|not null, primary key|
 |name|string|not null|
+|description|body|not null|
 |user_id|integer|not null, index, foreign_key|
 |team_id|integer|not null, index, foreign_key|
 |created_at|datetime|not null|
@@ -29,6 +30,15 @@
 |due_date|datetime|not null|
 |project_id|integer|not null, index, foreign_key|
 |assignee_id|integer|not null, index, foreign_key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+## **teams**
+|column name|data type|details|
+|-----------|-----------|-----------|
+|id|integer|not null, primary key|
+|name|string|not null|
+|description|body|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
