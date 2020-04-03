@@ -7,14 +7,10 @@
 
 **3. Projects (2 days - 4/8/2020)**
 * Users can create, read, update, and destroy projects
-* Adequate styling
-* Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 **4. Tasks (2 days - 4/13/2020)**
 * Users can create, read, update, and destroy tasks
-* Adequate styling
-* Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
 
