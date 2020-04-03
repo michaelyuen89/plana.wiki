@@ -43,9 +43,15 @@
     teams: {
       1: {
         id: 1,
-        name: "best team",
+        name: "best TAs",
+        description: "no description necessary"
+      },
+      2: {
+        id: 2,
+        name: "best circle",
         description: "no description necessary"
       }
+
     },
 
     users: {
@@ -53,13 +59,13 @@
         id: 1,
         name: "David Dickinson",
         email: "ddickinson@appacademy.io"
-        teamId: 1
+        teamIds: 1
       },
       2: {
         id: 2,
         name: "Peter Kim",
         email: "pkim@appacademy.io"
-        teamId: 1
+        teamIds: [1, 2]
       },
 
     },
