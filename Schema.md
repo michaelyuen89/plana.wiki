@@ -41,8 +41,14 @@
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-
-
+## **team memberships**
+|column name|data type|details|
+|-----------|-----------|-----------|
+|id|integer|not null, primary key|
+|user_id|integer|not null, index, foreign_key|
+|team_id|integer|not null, index, foreign_key|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 
 
