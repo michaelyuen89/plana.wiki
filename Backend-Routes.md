@@ -1,6 +1,6 @@
 ## HTML
 * GET / StaticPagesController#root
-* API Endpoints
+
 
 ## users
 * GET /api/users/:id - returns the user's information
