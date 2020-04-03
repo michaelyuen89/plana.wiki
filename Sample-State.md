@@ -51,31 +51,19 @@
     users: {
       1: {
         id: 1,
-        fname: "David",
-        lname: "Dickinson",
+        name: "David Dickinson",
         email: "ddickinson@appacademy.io"
+        teamId: 1
       },
       2: {
         id: 2,
-        fname: "Peter",
-        lname: "Kim",
+        name: "Peter Kim",
         email: "pkim@appacademy.io"
+        teamId: 1
       },
 
     },
 
-    teamMemberships: {
-      1: {
-        id: 1,
-        userId: 1
-        teamId: 1
-      },
-      2: {
-        id: 1,
-        userId: 1
-        teamId: 2
-      }
-    }
   },
   
   session: {
