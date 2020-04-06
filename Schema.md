@@ -14,7 +14,7 @@
 |-----------|-----------|-----------|
 |id|integer|not null, primary key|
 |name|string|not null|
-|description|body|(optional)|
+|description|text|(optional)|
 |user_id|integer|not null, index, foreign_key|
 |team_id|integer|not null, index, foreign_key|
 |created_at|datetime|not null|
@@ -25,7 +25,7 @@
 |-----------|-----------|-----------|
 |id|integer|not null, primary key|
 |name|string|not null|
-|description|body| (optional)|
+|description|text| (optional)|
 |due_date|datetime|not null|
 |project_id|integer|not null, index, foreign_key|
 |assignee_id|integer|not null, index, foreign_key|
@@ -37,7 +37,7 @@
 |-----------|-----------|-----------|
 |id|integer|not null, primary key|
 |name|string|not null|
-|description|body|(optional)|
+|description|text|(optional)|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
