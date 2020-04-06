@@ -27,5 +27,5 @@
 
 
 
-**7. Production README**
+**7. Production README (0.5 days)**
 * Write a production README
